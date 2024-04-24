@@ -14,7 +14,7 @@ Towards this end, certain behaviors and practices will not be tolerated.
   - Ruth Cheesley: @Ruth_Cheesley
   - Nyah Macklin: @Nyah_Macklin
   - David G. Simmons: @davidgs
-  - Robin Moffat: @rmoff
+  - Robin Moffatt: @rmoff
   - Mary Thengvall @mary_grace
   - Jeremy Meiss: @jeremymeiss
 
